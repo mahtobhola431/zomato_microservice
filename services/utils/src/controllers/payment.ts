@@ -89,7 +89,7 @@ export const payWithStripe = async (req: Request, res: Response) => {
           price_data: {
             currency: "inr",
             product_data: {
-              name: "Tomato food order",
+              name: "Zomato food order",
             },
             unit_amount: data.amount * 100,
           },

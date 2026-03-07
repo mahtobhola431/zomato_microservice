@@ -6,11 +6,11 @@ const ProtectedRoute = () => {
 
   const location = useLocation();
 
-  if (loading) return null;
+  // if (loading) return null;
 
-  if (!isAuth) {
-    return <Navigate to={"/login"} replace />;
-  }
+  // if (!isAuth) {
+  //   return <Navigate to={"/login"} replace />;
+  // }
 
   if (user?.role === null && location.pathname !== "/select-role") {
     return <Navigate to={"/select-role"} replace />;

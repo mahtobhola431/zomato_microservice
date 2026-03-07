@@ -11,6 +11,8 @@ export const connectDb = async (): Promise<Db> => {
   db = client.db();
 
   console.log("Admin service connected to mongodb");
+  console.log("DB NAME:", db.databaseName);
+
 
   return db;
 };

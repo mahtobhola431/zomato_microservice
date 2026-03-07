@@ -20,7 +20,7 @@ const Admin = () => {
           },
         }
       );
-
+      console.log("the fetch datavus",data)
       const response = await axios.get(
         `${adminService}/api/v1/admin/rider/pending`,
         {
