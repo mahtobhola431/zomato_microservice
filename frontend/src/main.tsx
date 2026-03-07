@@ -7,12 +7,13 @@ import { AppProvider } from "./context/AppContext.tsx";
 import "leaflet/dist/leaflet.css";
 import { SocketProvider } from "./context/SocketContext.tsx";
 
-export const authService = "http://localhost:5000";
-export const restaurantService = "http://localhost:5001";
-export const utilsService = "http://localhost:5002";
-export const realtimeService = "http://localhost:5004";
-export const riderService = "http://localhost:5005";
-export const adminService = "http://localhost:5006";
+export const restaurantService = "http://restaurant:5001";
+
+export  const authService = "http://auth:5000";
+export const realtimeService = "http://realtime:5004";
+export const riderService = "http://rider:5005";
+export const adminService = "http://admin:5006";
+export const utilsService = "http://utils:5002";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
